@@ -5,3 +5,5 @@ Welcome to the trivia-battle wiki!
 *Matthew Johnson    nosnhojdm@gmail.com   - 240-818-8485 <br> 
 *Colter Anderson    colteranderson@gmail.com  - 925-354-1489 <br>
 
+
+[Inputs and Outputs](https://github.com/jhollowayj/trivia-battle/wiki/Inputs-and-outputs)

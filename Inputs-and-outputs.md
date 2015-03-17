@@ -56,11 +56,11 @@ If "Submit Question" is clicked, then Json is sent to the server as this:
 <pre>
 {
      "SubmittedQuestion":{
-      "Question": "//QuestionText",
-      "AnswerA" : "//CorrectAnswer",
-      "AnswerB" : "//IncorrectAnswer",
-      "AnswerC" : "//IncorrectAnswer",
-      "AnswerD" : "//IncorrectAnswer"
+          "Question": "//QuestionText",
+          "AnswerA" : "//CorrectAnswer",
+          "AnswerB" : "//IncorrectAnswer",
+          "AnswerC" : "//IncorrectAnswer",
+          "AnswerD" : "//IncorrectAnswer"
      }
 }
 </pre>

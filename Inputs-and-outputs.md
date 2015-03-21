@@ -2,7 +2,9 @@ PHASE 1<br>
 
 When website is accessed, there are 2 text boxes for a username and password(this is placeholder for login system) as well as 5 text boxes (1 for question 4 for answers, the first answer box being the correct one). When "Start" button is pushed to start game, the username and password are sent to server as JSON<br>
 
+
 <pre>
+//GET, will get the questions with this GET
 {
     "username": "JohnDoe",
     "password": "mydogsnameissteve"
@@ -45,6 +47,7 @@ The server will then send 6 questions to the client as this:<br>
 After each question, this is sent in response
 
 <pre>
+//POST, nothing given back until last question
 {
     "username": "JohnDoe",
     "Correct": "true"
@@ -54,6 +57,7 @@ After each question, this is sent in response
 If "Submit Question" is clicked, then Json is sent to the server as this:
 
 <pre>
+//POST, nothing given back
 {
      "SubmittedQuestion":{
           "Question": "//QuestionText",

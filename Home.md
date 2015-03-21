@@ -7,3 +7,4 @@ Welcome to the trivia-battle wiki!
 
 
 [Inputs and Outputs](https://github.com/jhollowayj/trivia-battle/wiki/Inputs-and-outputs)
+[Design Doc](https://docs.google.com/document/d/1K7X0Eu7UDEVRzUgq4w-q6548vG6_-vJLstIldDP-2ZI/edit)

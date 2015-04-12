@@ -1,4 +1,4 @@
-<form name="submitQuestionForm">
+<--<form name="submitQuestionForm">
 
 <select name ="topics" onChange = "combo(this,'topic')">
  <div ng-repeat="t in topics">
@@ -23,3 +23,4 @@
 </br>
             <span>{{json}}</span>
         </form>
+-->
